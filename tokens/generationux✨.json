@@ -33,6 +33,10 @@
     "JetBrains Mono": {
       "$type": "fontFamilies",
       "$value": "JetBrains Mono"
+    },
+    "Lab Grotesque Mono": {
+      "$type": "fontFamilies",
+      "$value": "Lab Grotesque Mono"
     }
   },
   "generationux-font-sans": {

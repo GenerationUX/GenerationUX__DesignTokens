@@ -2,7 +2,7 @@
   "generationux-styles": {
     "background": {
       "$type": "color",
-      "$value": "#ff00ff",
+      "$value": "#E2D9EE",
       "$description": "background"
     },
     "card": {
@@ -17,7 +17,7 @@
     },
     "primary": {
       "$type": "color",
-      "$value": "#D8B4FE",
+      "$value": "#FFE0EA",
       "$description": "primary"
     },
     "primary-foreground": {
@@ -117,7 +117,7 @@
         }
       },
       "$type": "color",
-      "$value": "#D8B4FE",
+      "$value": "#FFE0EA",
       "$description": "muted"
     },
     "muted-foreground": {
@@ -131,7 +131,7 @@
         }
       },
       "$type": "color",
-      "$value": "#D8B4FE",
+      "$value": "#FFE0EA",
       "$description": "muted-foreground"
     },
     "border": {
@@ -145,12 +145,12 @@
         }
       },
       "$type": "color",
-      "$value": "#D8B4FE",
+      "$value": "#FFE0EA",
       "$description": "border"
     },
     "ring": {
       "$type": "color",
-      "$value": "#D8B4FE",
+      "$value": "#FFE0EA",
       "$description": "ring"
     }
   }
